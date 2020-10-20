@@ -46,3 +46,19 @@ Backend: Firebase
 * As an admin, I want to remove recipes so that I could remove the recipes which are backdated.
 * As an admin, I want to view recipes so that I could keep tacking on products.
 
+
+**List of tasks to be done, issues to be resolved till 24.03.2020**
+### Till 24 planning to do : 
+Home page where there are
+1.  Carousel
+2.  Trending recipes
+3.  Most viewed recipes
+
+
+**Currrent Progress**
+initial frontend setup
+Establish connection between frontend and github.
+Application body styling.(header,footer,main-body)#
+Header, footer components with styling.
+
+
