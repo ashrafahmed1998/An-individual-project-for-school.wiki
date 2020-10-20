@@ -19,4 +19,17 @@
 * As a user, I want to see how many people so that I could make it as it is.
 * As a user, I want to see the cooking time so that I could follow it easily.
 * As a user, I want to have the contacts so that I could contact the admin.
-* As a user, I want to log out so that I could only use my account
+* As a user, I want to log out so that I could only use my account.
+
+**Admin's user stories:**
+* As an admin, I want to log in so that I could operate it.
+* As an admin, I want to edit account setting so that I could keep things updated
+* As an admin, I want to manage content so that I could manage everything
+* As an admin, I want to add a content page so that I could add new things.
+* As an admin, I want to remove the content page so that I could remove things.
+* As an admin, I want to manage users so that I could manage users.
+* As an admin, I want to edit the account of the customer so that I could update their profile.
+* As an admin, I want to accept new recipes so that I could put on the product list.
+* As an admin, I want to decline new recipes so that I could remove recipes.
+* As an admin, I want to remove recipes so that I could remove the recipes which are backdated.
+* As an admin, I want to view recipes so that I could keep tacking on products.
