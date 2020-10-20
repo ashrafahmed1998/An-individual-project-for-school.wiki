@@ -47,7 +47,7 @@ Backend: Firebase
 * As an admin, I want to view recipes so that I could keep tacking on products.
 
 
-**List of tasks to be done, issues to be resolved till 24.03.2020**
+## **List of tasks to be done, issues to be resolved till 24.03.2020**
 ### Till 24 planning to do : 
 Home page where there are
 1.  Carousel
@@ -56,9 +56,9 @@ Home page where there are
 
 
 **Currrent Progress**
-initial frontend setup
-Establish connection between frontend and github.
-Application body styling.(header,footer,main-body)#
-Header, footer components with styling.
+* initial frontend setup
+* Establish connection between frontend and github.
+* Application body styling.(header,footer,main-body)#
+* Header, footer components with styling.
 
 
